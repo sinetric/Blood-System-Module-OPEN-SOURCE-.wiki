@@ -203,7 +203,7 @@ I advise you to not increase the blood cap beyond 750, the blood cap should real
 
 I also do not recommend modifying the module by increasing the "goriness" (making internal organs splat out, brains explode, intestines hanging out of the body, exposed ribs, etc.), it isn't my necessarily my fault if your game/project was moderated/deleted due to intense modifications.
 
-### Future of Blood/Gore System
+### Future of Blood System
 
 I'm planning to improve the backend-side of the module, starting to organize the codes and improve the performance. Here are my current plans for **v.1.1**:
 
