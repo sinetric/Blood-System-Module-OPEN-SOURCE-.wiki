@@ -1,4 +1,4 @@
-# BLOOD/GORE SYSTEM | DOCUMENTATION | VERSION 1.0 (NEW RELEASE)
+# BLOOD SYSTEM | DOCUMENTATION | VERSION 1.0 (NEW RELEASE)
 
 This wiki page will guide you on how you could use this system to its fullest potential, and how you could set it up yourself.
 
