@@ -173,7 +173,7 @@ module.Config = {
 To abide with the Roblox Terms Of Service, I've discussed in devforum on how I would try to make this system as appropriate as possible, me and my friend AstralNetwork have decided it's best to have these things in mind:
 * Blood Toggle On/Off Feature
 * This system should not be used on Xbox supported games
-* Limited amount of blood generated, implementation of blood amount cap.
+* Limited amount of blood generation, implementation of blood amount cap.
 
 I have implemented a feature in which the player can toggle whether they should display blood or not, here's how the logic works:
 
