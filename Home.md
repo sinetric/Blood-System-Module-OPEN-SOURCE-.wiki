@@ -12,7 +12,7 @@ This wiki page will guide you on how you could use this system to its fullest po
 
 ### SETUP:
 
-If you haven't downloaded the [module](https://github.com/sinetric/Blood-Gore-System-Module-OPEN-SOURCE-/blob/main/Setup_BGSM_v.1.0.rbxm) already, go ahead and download it first. 
+If you haven't downloaded the [module](https://www.roblox.com/library/6997902263/BSM-Open-Source) already, go ahead and download it first. 
 
 If you want to, you could open the [demo place](https://www.roblox.com/games/6992430398/Blood-System-Demonstration-OPEN-SOURCE) in studio and look at the scripts, I've also provided a short tutorial/info inside a script inside the [demo place](https://www.roblox.com/games/6992430398/Blood-System-Demonstration-OPEN-SOURCE) called "Handler" located in the Folder named "PartsFolder" stored within the workspace.
 
