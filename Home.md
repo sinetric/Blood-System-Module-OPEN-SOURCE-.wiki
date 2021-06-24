@@ -25,7 +25,7 @@ Put each models into their respective services, then ungroup them. It should loo
 
 ![Assets on their respective services](https://i.gyazo.com/f1d8d40de7d7da326935d4f970fca2b8.png)
 
-Boom! You're pretty much done! Next step:
+Boom! You're pretty much done!
 
 
 
