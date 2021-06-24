@@ -53,6 +53,8 @@ module:Decapitate(CharacterHead, CharacterHumanoid, true) --// ARGS: module:Deca
 module:DropBlood(CharacterHead, 3) --// ARGS: module:DropBlood(CharacterHead [ Instance, BasePart] , 3 [ Number Value, Blood Drop Severity)  Basically, the first argument "CharacterHead" will be the source of a Raycast that will go downwards, when this raycast hits a part, it will  emit a blood particle on the surface (currently does not follow the Raycast Normal)
 ```
 
+[Preview | Decapitation & Blood Emit](https://i.gyazo.com/92cc6839fd72f0e59daaa451b9d155d4.mp4)
+
 Currently, these lines of code does emit blood effects and does decapitate the target, but we want more! Lets say we want to add an effect in which the head will constantly emit smaller blood effects per every certain amount of time, we can simply implement this!
 
 ```lua
@@ -65,6 +67,8 @@ module:DropBlood(CharacterHead, 3) --// ARGS: module:DropBlood(CharacterHead [ I
 module:DropSmallBloodInterval(1, 3, CharacterHead, 0.3, 50) --// ARGS: module:DropSmallBloodInterval(min [ Number Value | Minimum amount of blood parts emitted ], [ Number Value | Maximum amount of blood parts emitted ], CharacterHead [ Instance, BasePart | Blood Part Source] , 0.3 [ Number Value | | Amount of time before the next blood part emission ], 50 [ Number Value | | Amount of time blood parts will be emitted ])
 ```
 
+[Preview | Decapitation, Blood Emit & Constant blood emission](https://i.gyazo.com/9cbd54c9aeef61f926174d156ef0a7dd.mp4)
+
 Don't want to decapitate? Want to cut the limbs off of targets instead? No worries, we've got a method that does just that!
 
 ```lua
@@ -76,6 +80,8 @@ module:DropBlood(CharacterLimb, 3) --// ARGS: module:DropBlood(CharacterLimb [ I
 
 module:DropSmallBloodInterval(1, 3, CharacterLimb, 0.3, 50) --// ARGS: module:DropSmallBloodInterval(min [ Number Value | Minimum amount of blood parts emitted ], [ Number Value | Maximum amount of blood parts emitted ], CharacterLimb [ Instance, BasePart | Blood Part Source] , 0.3 [ Number Value | | Amount of time before the next blood part emission ], 50 [ Number Value | | Amount of time blood parts will be emitted ])
 ```
+
+[Preview | Limb removal, Blood Emit & Constant blood emission](https://i.gyazo.com/99b74dd7df26970b46865abf68125eaf.mp4)
 
 Additional notes for the M:RemoveLimb() function: For R15 characters, please specify the first argument (CharacterLimb) as the Upper Part of the limb, ex: "LeftUpperArm" or "RightUpperArm". Also, you cannot cut legs off (applies to all rigtype) as of version 1.0 (i'm planning to add this in the upcoming versions of the system)
 
@@ -195,4 +201,18 @@ This current method I'm using works flawlessly, you could do something like this
 
 I advise you to not increase the blood cap beyond 750, the blood cap should really depend on the average amount of active players in the server. Don't set the cap to below or around 100-200 though, the blood cap is the maximum amount of blood parts generated, not blood parts displayed to each player. I also advise you to not remove this "blood toggle on/off" feature, as this is a core feature to the system.
 
-I also do not recommend modifying the module by increasing the "goriness" (making internal organs splat out, brains explode, intestines hanging out of the body, exposed ribs, etc.), it isn't my necessarily my fault if your game/project was moderated/deleted due to intense modifications, it is not my responsibility if your game/project has been moderated due to intense modifications.
+I also do not recommend modifying the module by increasing the "goriness" (making internal organs splat out, brains explode, intestines hanging out of the body, exposed ribs, etc.), it isn't my necessarily my fault if your game/project was moderated/deleted due to intense modifications.
+
+### Future of Blood/Gore System
+
+I'm planning to improve the backend-side of the module, starting to organize the codes and improve the performance. Here are my current plans for **v.1.1**:
+
+* Improvise module performance
+* Debug mode for developers
+* :RemoveLimb() ability to remove legs
+* More configuration
+
+
+### Conclusion
+
+Thanks for using my system, I hope you have a very nice day/night, good luck on your future projects!
